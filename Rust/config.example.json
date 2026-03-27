@@ -1,0 +1,16 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 3000,
+    "comment": "ในโค้ดใช้ env PORT (ค่าเริ่มต้น 3000)"
+  },
+  "logging": {
+    "rust_log": "info,tower_http=info",
+    "log_format": "json",
+    "comment": "RUST_LOG และ LOG_FORMAT=json"
+  },
+  "architecture": {
+    "kind": "event_driven_web_application",
+    "description": "HTTP รับคำขอ → ส่ง event เข้า mpsc channel → worker ประมวลผลแยก task"
+  }
+}

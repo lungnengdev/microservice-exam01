@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    image: exam1-app-csharp
+    container_name: exam1-app-csharp
+    ports:
+      - "3087:3000"
+    environment:
+      - PORT=3000

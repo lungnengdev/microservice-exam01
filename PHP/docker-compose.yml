@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    image: exam1-app-php
+    container_name: exam1-app-php
+    ports:
+      - "3086:3000"
+    environment:
+      - PORT=3000

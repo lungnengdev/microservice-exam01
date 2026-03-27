@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    image: exam1-app-python
+    container_name: exam1-app-python
+    ports:
+      - "3085:3000"
+    environment:
+      - PORT=3000

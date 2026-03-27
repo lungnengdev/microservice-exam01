@@ -1,0 +1,42 @@
+[
+  {
+    "event_type": "application.log",
+    "payload": {
+      "@timestamp": "2025-03-25T10:15:30.123456Z",
+      "level": "INFO",
+      "service": { "name": "exam1-app", "version": "0.1.0" },
+      "message": "Service startup",
+      "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736",
+      "span_id": "00f067aa0ba902b7",
+      "log": { "logger": "exam1_app" },
+      "labels": { "environment": "development" }
+    }
+  },
+  {
+    "event_type": "application.log",
+    "payload": {
+      "@timestamp": "2025-03-25T10:15:31.000000Z",
+      "level": "WARN",
+      "service": { "name": "exam1-app", "version": "0.1.0" },
+      "message": "Retry scheduled for downstream dependency",
+      "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736",
+      "span_id": "11a178aa0ba902c8",
+      "log": { "logger": "exam1_app" },
+      "labels": { "environment": "development" }
+    }
+  },
+  {
+    "event_type": "application.log",
+    "payload": {
+      "@timestamp": "2025-03-25T10:15:32.500000Z",
+      "level": "ERROR",
+      "service": { "name": "exam1-app", "version": "0.1.0" },
+      "message": "Downstream timeout after 3 retries",
+      "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736",
+      "span_id": "22b289bb1cb913d9",
+      "error": { "type": "TimeoutError", "message": "connection timed out" },
+      "log": { "logger": "exam1_app" },
+      "labels": { "environment": "development" }
+    }
+  }
+]

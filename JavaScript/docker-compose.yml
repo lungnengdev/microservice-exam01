@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    image: exam1-app-js
+    container_name: exam1-app-js
+    ports:
+      - "3084:3000"
+    environment:
+      - PORT=3000

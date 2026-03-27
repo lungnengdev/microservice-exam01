@@ -1,0 +1,7 @@
+services:
+  app:
+    build: .
+    image: exam1-app-bash
+    container_name: exam1-app-bash
+    volumes:
+      - ./events.json:/app/events.json

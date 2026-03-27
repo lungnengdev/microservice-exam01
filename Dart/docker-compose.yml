@@ -1,0 +1,12 @@
+# ถ้า `docker-compose up` แจ้งว่า port 3083 ถูกใช้แล้ว หรือเปิดเบราว์เซอร์แล้วได้ 401
+# + JSON "Authorization header is required" — พอร์ตนั้นไม่ใช่ exam1-app (มักเป็น SSH -L หรือแอปอื่น)
+# แก้: หยุดโปรแกรมที่ใช้ 3083 หรือเปลี่ยนด้านล่างเป็น "13083:3000" แล้วเข้า http://localhost:13083
+services:
+  app:
+    build: .
+    image: exam1-app-dart
+    container_name: exam1-app-dart
+    ports:
+      - "3083:3000"
+    environment:
+      - PORT=3000

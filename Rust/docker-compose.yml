@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    image: exam1-app
+    container_name: exam1-app
+    ports:
+      - "3080:3000"
+    environment:
+      - RUST_LOG=info,tower_http=info
+      # LOG_FORMAT=json  # เปิดเพื่อ log แบบ JSON (ข้อ 2b)
+    restart: unless-stopped

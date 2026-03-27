@@ -1,0 +1,9 @@
+{
+  "name": "exam1/app",
+  "description": "Event Driven Web Application (ReactPHP HTTP)",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "react/http": "^1.11"
+  }
+}

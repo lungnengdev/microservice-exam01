@@ -1,0 +1,13 @@
+{
+  "name": "exam1-app",
+  "version": "0.1.0",
+  "description": "Event Driven Web Application (Express)",
+  "type": "module",
+  "main": "main.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

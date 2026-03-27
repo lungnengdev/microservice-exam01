@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    image: exam1-app-go
+    container_name: exam1-app-go
+    ports:
+      - "3082:3000"
+    environment:
+      - PORT=3000

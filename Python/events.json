@@ -1,0 +1,20 @@
+{
+  "event_type": "application.log",
+  "payload": {
+    "@timestamp": "2025-03-25T10:15:30.123456Z",
+    "level": "INFO",
+    "service": {
+      "name": "exam1-app",
+      "version": "0.1.0"
+    },
+    "message": "Audit: business event accepted for async processing",
+    "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736",
+    "span_id": "00f067aa0ba902b7",
+    "log": {
+      "logger": "exam1_app"
+    },
+    "labels": {
+      "environment": "development"
+    }
+  }
+}

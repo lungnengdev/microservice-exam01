@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    image: exam1-app-java
+    container_name: exam1-app-java
+    ports:
+      - "3081:3000"
+    environment:
+      - PORT=3000
